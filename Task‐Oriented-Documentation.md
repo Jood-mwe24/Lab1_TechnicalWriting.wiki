@@ -1,5 +1,3 @@
-In Calculators we have 4 main operations we can apply on numbers they are :
-
 # task oriented documentation
 ## The addition (+)
 Addition is used to add two or more numbers
