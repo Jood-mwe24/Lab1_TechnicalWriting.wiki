@@ -1,19 +1,31 @@
+# Functional Documentation
+
 ## What is Calculator App ?
-
-
+A calculator is a device that performs arithmetic operations on numbers. Basic calculators can do only addition, subtraction, multiplication and division mathematical calculations.
 
 
 ## How To Use The Calculator :
 
 ### Enter the first number 
 
-You Press on the number you would like to use first from the numbers keyboard you can see here 
+Press on the number you would like to use first from the numbers keyboard you can see here 
+
+
+## Enter the operation 
+Press on the Operation you would like to apply on the number 
+
+## Enter the second number 
+Press on the number you would like to apply the operation on  from the numbers keyboard
+
+## Result or another operation ?
+
+If you're done and you want to see the resultant you would press the equal sign " = " 
+
+and if you want to complete calculating you repeat the first and second instructions 
+
+## Result Space 
+
+you would find the resultant appear on the space below 
 
 
 
-
-<div align="center">
-<a href="https://www.youtube.com/watch?v=x-2HjO4iGXI">
-<img src="https://img.youtube.com/vi/x-2HjO4iGXI/0.jpg" style="width:50%;">
-</a> 
-</div>
