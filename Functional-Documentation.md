@@ -10,7 +10,7 @@ A calculator is a device that performs arithmetic operations on numbers. Basic c
 
 Press on the number you would like to use first from the numbers keyboard you can see here 
 
-
+![image](Math_programming_calc_figure_2.jpg)
 ## Enter the operation 
 Press on the Operation you would like to apply on the number 
 
