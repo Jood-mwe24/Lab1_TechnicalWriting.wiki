@@ -65,5 +65,6 @@ And hear  find more details on this YouTube video
 <div align="center">
 <a href="https://www.youtube.com/watch?v=x-2HjO4iGXI">
 <img src="https://img.youtube.com/vi/x-2HjO4iGXI.jpg" style="width:50%;">
-</a> </div>
+</a>
+ </div>
 
